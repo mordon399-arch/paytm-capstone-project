@@ -1,0 +1,22 @@
+EDA Checks:
+Exact Default Rate: 20.25%
+Missing Bureau Score: 20.00%
+
+--- Confusion Matrices ---
+
+Logistic Regression:
+[[69 11]
+ [13  7]]
+
+Decision Tree:
+[[59 21]
+ [14  6]]
+
+--- Model Comparison Table ---
+                     Accuracy  Precision  Recall  F1 Score  ROC AUC
+Model                                                              
+Logistic Regression      0.76     0.3889    0.35    0.3684   0.7188
+Decision Tree            0.65     0.2222    0.30    0.2553   0.5188
+
+--- ROC Curve ---
+Saved to roc_curve.png (Logistic Regression + Decision Tree, same train/test split, AUC annotated in legend).
